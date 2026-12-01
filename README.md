@@ -2,7 +2,7 @@
   <img src="docs/images/logo.png" width="80" alt="Islet 图标">
   <h1>Islet</h1>
   <p>在 Windows 上打开一套独立的 Debian 13 工作台，使用终端、浏览器和 AI 编程工具。</p>
-  <p><a href="https://github.com/CyanQX/Islet/releases/latest"><strong>下载 Windows x64</strong></a> · <a href="https://github.com/CyanQX/Islet/releases">版本记录</a> · <a href="https://github.com/CyanQX/Islet/issues/new">反馈问题</a></p>
+  <p><a href="https://github.com/CyanQX/Islet/releases/latest"><strong>下载 Windows x64</strong></a> · <a href="https://github.com/CyanQX/Islet/releases">版本记录</a> · <a href="CHANGELOG.md">修复日志</a> · <a href="https://github.com/CyanQX/Islet/issues/new">反馈问题</a></p>
 </div>
 
 ![Islet 工作台，左侧为项目、浏览器和账号入口](docs/images/workbench.png)
@@ -205,7 +205,7 @@ DISM /Online /Enable-Feature /FeatureName:HypervisorPlatform /All
 | 安装后提示虚拟化不可用 | 检查 BIOS 或 UEFI 虚拟化开关及 Windows「虚拟机监控程序平台」，重启后重试。 |
 | 重装后提示旧存储目录找不到 | 旧盘可用时接回原盘。准备新建环境时，在向导里选新的本地文件夹再继续。 |
 | 显示 55% 或长时间停在某个软件包 | 55% 是阶段估算。打开「操作详情」查看包名和日志。出现下载超时或提前断开时，检查已应用的代理和出口，再点「继续安装」。已有下载会尝试续传。 |
-| Node.js 24 下载超时或出现 TLS 提前断开 | 从 1.3.41 发行页重新下载安装包并覆盖安装，保留已有环境数据。回到向导点「继续安装」，修复包会尝试续传，并在安装前校验软件包。 |
+| Node.js 24 下载超时或出现 TLS 提前断开 | 从[最新发行页](https://github.com/CyanQX/Islet/releases/latest)重新下载安装包并覆盖安装，保留已有环境数据。回到向导点「继续安装」，修复包会尝试续传，并在安装前校验软件包。 |
 | 代理或 DNS 检查失败 | 回「网络代理」核对出口、测速并点击「应用代理」。需要时测试加密 DNS，再运行网络与隔离检查。 |
 | 浏览器提示授权成功，账号还没出现在列表 | 回到对应账号管理，查看授权回调和保存状态。Codex 浏览器授权支持粘贴完整回调地址，Claude 以授权弹窗提示为准。 |
 | 应用更新仍显示当前版本 | 在「检查更新」点击立即检查。如发行页将安装包替换为同一版本号，按发行说明直接使用新安装包。 |
